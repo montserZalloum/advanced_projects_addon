@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2025-12-06 14:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "wizard_completed",
+  "enabled_methodologies",
+  "default_methodology",
+  "section_break_features",
+  "enable_advanced_dashboards",
+  "enable_risk_management",
+  "column_break_features",
+  "enable_change_management",
+  "enable_methodology_templates"
+ ],
+ "fields": [
+  {
+   "fieldname": "wizard_completed",
+   "fieldtype": "Check",
+   "label": "Wizard Completed",
+   "default": "0"
+  },
+  {
+   "fieldname": "enabled_methodologies",
+   "fieldtype": "MultiSelect",
+   "label": "Enabled Methodologies",
+   "options": "Agile\nWaterfall\nLean\nHybrid",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_methodology",
+   "fieldtype": "Select",
+   "label": "Default Methodology",
+   "options": "Agile\nWaterfall\nLean\nHybrid"
+  },
+  {
+   "fieldname": "section_break_features",
+   "fieldtype": "Section Break",
+   "label": "Feature Toggles"
+  },
+  {
+   "fieldname": "enable_advanced_dashboards",
+   "fieldtype": "Check",
+   "label": "Enable Advanced Dashboards",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_risk_management",
+   "fieldtype": "Check",
+   "label": "Enable Risk Management",
+   "default": "1"
+  },
+  {
+   "fieldname": "column_break_features",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_change_management",
+   "fieldtype": "Check",
+   "label": "Enable Change Management",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_methodology_templates",
+   "fieldtype": "Check",
+   "label": "Enable Methodology Templates",
+   "default": "1"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-06 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Module Addon",
+ "name": "AP Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Projects Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Projects User",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "issingle": 1
+}

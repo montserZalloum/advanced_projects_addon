@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-06 14:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sprint_name",
+  "project",
+  "column_break_1",
+  "sprint_number",
+  "section_break_dates",
+  "start_date",
+  "end_date",
+  "column_break_dates",
+  "status",
+  "section_break_goals",
+  "sprint_goal",
+  "planned_velocity",
+  "actual_velocity"
+ ],
+ "fields": [
+  {
+   "fieldname": "sprint_name",
+   "fieldtype": "Data",
+   "label": "Sprint Name",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sprint_number",
+   "fieldtype": "Int",
+   "label": "Sprint Number"
+  },
+  {
+   "fieldname": "section_break_dates",
+   "fieldtype": "Section Break",
+   "label": "Dates"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_dates",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planning\nActive\nCompleted\nCancelled",
+   "default": "Planning",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section_break_goals",
+   "fieldtype": "Section Break",
+   "label": "Sprint Goals & Metrics"
+  },
+  {
+   "fieldname": "sprint_goal",
+   "fieldtype": "Text",
+   "label": "Sprint Goal"
+  },
+  {
+   "fieldname": "planned_velocity",
+   "fieldtype": "Int",
+   "label": "Planned Velocity (Story Points)"
+  },
+  {
+   "fieldname": "actual_velocity",
+   "fieldtype": "Int",
+   "label": "Actual Velocity",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-06 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Module Addon",
+ "name": "AP Sprint",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Projects Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Projects User",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "format:SPR-{project}-{sprint_number}",
+ "title_field": "sprint_name"
+}

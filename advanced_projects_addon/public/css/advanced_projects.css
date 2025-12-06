@@ -1,0 +1,78 @@
+/**
+ * Advanced Projects Addon - Custom Styles
+ */
+
+/* Methodology badges */
+.indicator.green { background-color: #28a745 !important; }
+.indicator.blue { background-color: #007bff !important; }
+.indicator.orange { background-color: #fd7e14 !important; }
+.indicator.purple { background-color: #6f42c1 !important; }
+.indicator.gray { background-color: #6c757d !important; }
+
+/* Dashboard cards */
+.project-dashboard .card {
+	border: 1px solid #e3e6f0;
+	border-radius: 8px;
+	box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15);
+	margin-bottom: 15px;
+}
+
+.project-dashboard .card h5 {
+	color: #4e73df;
+	margin-bottom: 10px;
+	font-weight: 600;
+}
+
+.project-dashboard .card h2 {
+	margin: 0;
+	font-size: 2em;
+	font-weight: 700;
+}
+
+/* Wizard styling */
+.wizard-intro h3 {
+	color: #4e73df;
+	margin-bottom: 15px;
+}
+
+.wizard-intro p {
+	font-size: 14px;
+	color: #5a5c69;
+	margin-bottom: 10px;
+}
+
+/* Advanced PM section highlight */
+[data-fieldname="enable_advanced_pm_section"] {
+	background: #f8f9fc;
+	padding: 15px;
+	border-radius: 8px;
+	margin-bottom: 15px;
+}
+
+/* Methodology-specific colors */
+.methodology-agile { color: #28a745; }
+.methodology-waterfall { color: #007bff; }
+.methodology-lean { color: #fd7e14; }
+.methodology-hybrid { color: #6f42c1; }
+
+/* Risk level colors */
+.risk-low { color: #28a745; }
+.risk-medium { color: #ffc107; }
+.risk-high { color: #fd7e14; }
+.risk-critical { color: #dc3545; }
+
+/* Status indicators */
+.status-completed { color: #28a745; font-weight: 600; }
+.status-in-progress { color: #17a2b8; font-weight: 600; }
+.status-planned { color: #6c757d; font-weight: 600; }
+.status-delayed { color: #dc3545; font-weight: 600; }
+
+/* Dashboard button styling */
+
+/* Form indicators */
+.form-dashboard-section .indicator {
+	padding: 5px 12px;
+	border-radius: 4px;
+	font-weight: 600;
+	font-size: 12px;
+}

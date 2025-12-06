@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-06 14:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "waste_title",
+  "project",
+  "column_break_1",
+  "waste_type",
+  "identified_date",
+  "section_break_description",
+  "description",
+  "impact",
+  "section_break_improvement",
+  "improvement_action",
+  "status",
+  "column_break_improvement",
+  "action_date",
+  "resolved_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "waste_title",
+   "fieldtype": "Data",
+   "label": "Waste Title",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "waste_type",
+   "fieldtype": "Select",
+   "label": "Waste Type",
+   "options": "Waiting\nOverproduction\nDefects\nMotion\nTransportation\nInventory\nOver-processing",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "identified_date",
+   "fieldtype": "Date",
+   "label": "Identified Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "section_break_description",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "impact",
+   "fieldtype": "Text",
+   "label": "Impact"
+  },
+  {
+   "fieldname": "section_break_improvement",
+   "fieldtype": "Section Break",
+   "label": "Improvement Action"
+  },
+  {
+   "fieldname": "improvement_action",
+   "fieldtype": "Text Editor",
+   "label": "Improvement Action"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Identified\nAnalyzed\nAction Taken\nResolved",
+   "default": "Identified"
+  },
+  {
+   "fieldname": "column_break_improvement",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_date",
+   "fieldtype": "Date",
+   "label": "Action Date"
+  },
+  {
+   "fieldname": "resolved_date",
+   "fieldtype": "Date",
+   "label": "Resolved Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-06 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Project Module Addon",
+ "name": "AP Waste Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Projects Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Projects User",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "format:WST-{project}-{#####}",
+ "title_field": "waste_title"
+}

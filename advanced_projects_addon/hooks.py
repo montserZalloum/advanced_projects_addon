@@ -25,8 +25,8 @@ app_license = "agpl-3.0"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/advanced_projects_addon/css/advanced_projects_addon.css"
-# app_include_js = "/assets/advanced_projects_addon/js/advanced_projects_addon.js"
+app_include_css = "/assets/advanced_projects_addon/css/advanced_projects.css"
+app_include_js = "/assets/advanced_projects_addon/js/advanced_projects.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/advanced_projects_addon/css/advanced_projects_addon.css"
@@ -43,8 +43,13 @@ app_license = "agpl-3.0"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
+doctype_js = {
+	"Project": "public/js/project_override.js",
+	"Task": "public/js/task_override.js"
+}
+doctype_list_js = {
+	"Project": "public/js/project_list.js"
+}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
@@ -83,7 +88,7 @@ app_license = "agpl-3.0"
 # ------------
 
 # before_install = "advanced_projects_addon.install.before_install"
-# after_install = "advanced_projects_addon.install.after_install"
+after_install = "advanced_projects_addon.install.after_install"
 
 # Uninstallation
 # ------------
@@ -137,13 +142,47 @@ app_license = "agpl-3.0"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Project": {
+		"validate": "advanced_projects_addon.overrides.project.validate",
+		"on_update": "advanced_projects_addon.overrides.project.on_update",
+	},
+	"Task": {
+		"validate": "advanced_projects_addon.overrides.task.validate",
+	}
+}
+
+# Fixtures - Custom Fields
+# -------------------------
+# Export custom fields as fixtures for easy installation
+
+fixtures = [
+	{
+		"dt": "Custom Field",
+		"filters": [
+			[
+				"name",
+				"in",
+				[
+					# Project custom fields
+					"Project-enable_advanced_pm",
+					"Project-project_methodology",
+					"Project-project_phase_pmi",
+					"Project-sponsor",
+					"Project-planned_budget",
+					"Project-constraints",
+					"Project-assumptions",
+					"Project-success_criteria",
+					# Task custom fields
+					"Task-story_points",
+					"Task-wbs_code",
+					"Task-sprint",
+					"Task-phase",
+				]
+			]
+		]
+	}
+]
 
 # Scheduled Tasks
 # ---------------
